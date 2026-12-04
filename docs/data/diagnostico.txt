@@ -1,18 +1,18 @@
 [relogio] baixando https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/balanco_energia_subsistema_ho/BALANCO_ENERGIA_SUBSISTEMA_2026.parquet
 [relogio]   ok — 2.0 MB
-[relogio] shape=(40200, 9)
+[relogio] shape=(40320, 9)
 [relogio] colunas reais: id_subsistema, nom_subsistema, din_instante, val_gerhidraulica, val_gertermica, val_gereolica, val_gersolar, val_carga, val_intercambio
 [relogio] mapeamento: {"instante": "din_instante", "subsistema": "id_subsistema", "hidraulica": "val_gerhidraulica", "termica": "val_gertermica", "eolica": "val_gereolica", "solar": "val_gersolar", "nuclear": null, "carga": "val_carga", "intercambio": "val_intercambio"}
 [relogio] AVISO — sem coluna correspondente para: ['nuclear']
 [relogio] baixando CMO https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/cmo_tm/CMO_SEMIHORARIO_2026.parquet
 [relogio]   ok — 0.41 MB, colunas: ['id_subsistema', 'nom_subsistema', 'din_instante', 'val_cmo']
-[relogio]   CMO horario: 31968 linhas, ate 2026-12-03 23:00:00
-[relogio] SE: dia 2026-12-01 | melhor 14h (81.1) | pior 0h (104.3) | delta 23.2 (faixa 5.9–45.1) | media 45d 98.3 (so termica 73.8)
-[relogio]    preco: barata 7h (R$ 0.0/MWh, 93.3 kg) | coincide com a limpa: False | custo em carbono de decidir pelo preco: 12.2 kg/MWh | correl 30d pearson=0.204 spearman=0.036 (n=721, horas a custo zero=271)
-[relogio] S: dia 2026-12-01 | melhor 18h (53.3) | pior 7h (71.6) | delta 18.3 (faixa 11.7–26.8) | media 45d 63.7 (so termica 38.8)
-[relogio]    preco: barata 7h (R$ 0.0/MWh, 71.6 kg) | coincide com a limpa: False | custo em carbono de decidir pelo preco: 18.3 kg/MWh | correl 30d pearson=-0.092 spearman=-0.542 (n=721, horas a custo zero=286)
-[relogio] NE: dia 2026-12-01 | melhor 22h (23.4) | pior 10h (43.7) | delta 20.3 (faixa 20.8–19.7) | media 45d 35.0 (so termica 13.1)
-[relogio]    preco: barata 6h (R$ 0.0/MWh, 34.3 kg) | coincide com a limpa: False | custo em carbono de decidir pelo preco: 10.9 kg/MWh | correl 30d pearson=0.237 spearman=-0.386 (n=721, horas a custo zero=280)
-[relogio] N: dia 2026-12-01 | melhor 19h (102.3) | pior 1h (215.7) | delta 113.4 (faixa 49.9–194.1) | media 45d 198.9 (so termica 181.4)
-[relogio]    preco: barata 8h (R$ 13.8/MWh, 158.0 kg) | coincide com a limpa: False | custo em carbono de decidir pelo preco: 55.7 kg/MWh | correl 30d pearson=-0.008 spearman=0.13 (n=721, horas a custo zero=27)
-[relogio] gravado /home/runner/work/relogio-carbono/relogio-carbono/docs/data/sin.json (21.0 kB)
+[relogio]   CMO horario: 32064 linhas, ate 2026-12-04 23:00:00
+[relogio] SE: dia 2026-12-02 | melhor 14h (82.2) | pior 3h (101.8) | delta 19.6 (faixa 4.7–38.6) | media 45d 98.4 (so termica 74.0)
+[relogio]    preco: barata 7h (R$ 0.0/MWh, 92.6 kg) | coincide com a limpa: False | custo em carbono de decidir pelo preco: 10.4 kg/MWh | correl 30d pearson=0.244 spearman=0.033 (n=721, horas a custo zero=262)
+[relogio] S: dia 2026-12-02 | melhor 21h (52.1) | pior 7h (62.4) | delta 10.3 (faixa 6.5–15.2) | media 45d 63.8 (so termica 39.0)
+[relogio]    preco: barata 7h (R$ 0.0/MWh, 62.4 kg) | coincide com a limpa: False | custo em carbono de decidir pelo preco: 10.3 kg/MWh | correl 30d pearson=-0.078 spearman=-0.512 (n=721, horas a custo zero=277)
+[relogio] NE: dia 2026-12-02 | melhor 0h (24.3) | pior 11h (44.9) | delta 20.6 (faixa 21.6–19.3) | media 45d 34.8 (so termica 13.0)
+[relogio]    preco: barata 7h (R$ 0.0/MWh, 37.0 kg) | coincide com a limpa: False | custo em carbono de decidir pelo preco: 12.7 kg/MWh | correl 30d pearson=0.238 spearman=-0.401 (n=721, horas a custo zero=271)
+[relogio] N: dia 2026-12-02 | melhor 19h (101.3) | pior 3h (206.7) | delta 105.4 (faixa 46.3–180.2) | media 45d 197.3 (so termica 179.7)
+[relogio]    preco: barata 7h (R$ 7.1/MWh, 168.5 kg) | coincide com a limpa: False | custo em carbono de decidir pelo preco: 67.2 kg/MWh | correl 30d pearson=0.002 spearman=0.123 (n=721, horas a custo zero=24)
+[relogio] gravado /home/runner/work/relogio-carbono/relogio-carbono/docs/data/sin.json (20.9 kB)
