@@ -8,11 +8,11 @@
 [relogio]   ok — 0.41 MB, colunas: ['id_subsistema', 'nom_subsistema', 'din_instante', 'val_cmo']
 [relogio]   CMO horario: 32160 linhas, ate 2026-12-05 23:00:00
 [relogio] SE: dia 2026-12-03 | melhor 20h (90.7) | pior 6h (100.1) | delta 9.4 (faixa 8.2–11.0) | media 45d 98.5 (so termica 74.1)
-[relogio]    preco: barata 9h (R$ 0.0/MWh, 93.3 kg) | coincide com a limpa: False | custo em carbono de decidir pelo preco: 2.6 kg/MWh | correl 30d pearson=0.255 spearman=0.025 (n=721, horas a custo zero=258)
+[relogio]    preco: barata 9h (R$ 0.0/MWh, 93.3 kg) | coincide com a limpa: False | custo em carbono de decidir pelo preco: 2.6 kg/MWh | correl 30d pearson=0.255 spearman=0.027 (n=721, horas a custo zero=258)
 [relogio] S: dia 2026-12-03 | melhor 18h (47.5) | pior 9h (71.0) | delta 23.5 (faixa 15.7–33.4) | media 45d 63.9 (so termica 39.1)
 [relogio]    preco: barata 9h (R$ 0.0/MWh, 71.0 kg) | coincide com a limpa: False | custo em carbono de decidir pelo preco: 23.5 kg/MWh | correl 30d pearson=-0.07 spearman=-0.517 (n=721, horas a custo zero=271)
 [relogio] NE: dia 2026-12-03 | melhor 18h (28.7) | pior 10h (46.6) | delta 17.9 (faixa 19.2–16.3) | media 45d 34.7 (so termica 12.8)
-[relogio]    preco: barata 9h (R$ 0.0/MWh, 46.1 kg) | coincide com a limpa: False | custo em carbono de decidir pelo preco: 17.4 kg/MWh | correl 30d pearson=0.239 spearman=-0.411 (n=721, horas a custo zero=265)
-[relogio] N: dia 2026-12-03 | melhor 19h (103.3) | pior 4h (218.1) | delta 114.8 (faixa 50.9–195.8) | media 45d 195.8 (so termica 178.1)
-[relogio]    preco: barata 7h (R$ 9.3/MWh, 173.0 kg) | coincide com a limpa: False | custo em carbono de decidir pelo preco: 69.7 kg/MWh | correl 30d pearson=0.014 spearman=0.13 (n=721, horas a custo zero=23)
+[relogio]    preco: barata 9h (R$ 0.0/MWh, 46.1 kg) | coincide com a limpa: False | custo em carbono de decidir pelo preco: 17.4 kg/MWh | correl 30d pearson=0.24 spearman=-0.411 (n=721, horas a custo zero=265)
+[relogio] N: dia 2026-12-03 | melhor 19h (103.3) | pior 4h (218.1) | delta 114.8 (faixa 50.9–195.9) | media 45d 195.8 (so termica 178.1)
+[relogio]    preco: barata 7h (R$ 9.3/MWh, 173.0 kg) | coincide com a limpa: False | custo em carbono de decidir pelo preco: 69.7 kg/MWh | correl 30d pearson=0.014 spearman=0.129 (n=721, horas a custo zero=23)
 [relogio] gravado /home/runner/work/relogio-carbono/relogio-carbono/docs/data/sin.json (20.9 kB)
