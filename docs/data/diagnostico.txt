@@ -6,7 +6,7 @@
 [relogio] AVISO — sem coluna correspondente para: ['nuclear']
 [relogio] baixando CMO https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/cmo_tm/CMO_SEMIHORARIO_2026.parquet
 [relogio]   ok — 0.44 MB, colunas: ['id_subsistema', 'nom_subsistema', 'din_instante', 'val_cmo']
-[relogio]   CMO horario: 33504 linhas, ate 2026-12-20 23:00:00
+[relogio]   CMO horario: 33600 linhas, ate 2026-12-21 23:00:00
 [relogio] SE: dia 2026-12-18 | melhor 18h (38.6) | pior 9h (50.0) | delta 11.4 (faixa 11.6–11.3) | media 45d 94.0 (so termica 69.2)
 [relogio]    preco: barata 7h (R$ 0.0/MWh, 49.3 kg) | coincide com a limpa: False | custo em carbono de decidir pelo preco: 10.7 kg/MWh | correl 30d pearson=0.101 spearman=-0.001 (n=697, horas a custo zero=259)
 [relogio] S: dia 2026-12-18 | melhor 22h (25.9) | pior 10h (39.0) | delta 13.1 (faixa 13.0–13.0) | media 45d 61.8 (so termica 36.8)
